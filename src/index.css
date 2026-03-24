@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* ----------------------------------------------------------------
+ * Mission Liner カスタムカラー & アニメーション
+ * ---------------------------------------------------------------- */
+:root {
+  --sky-light: oklch(0.92 0.05 220);
+  --sky-medium: oklch(0.75 0.12 220);
+  --train-blue: oklch(0.55 0.2 240);
+  --train-white: oklch(0.98 0 0);
+  --track-brown: oklch(0.45 0.08 60);
+  --grass-green: oklch(0.65 0.18 145);
+  --success-gold: oklch(0.8 0.18 85);
+  --foreground: oklch(0.25 0.02 250);
+  --muted-foreground: oklch(0.5 0.02 220);
+}
+
+/* Tailwind v4: カスタムカラーをユーティリティクラスとして登録 */
+@theme inline {
+  --font-sans: 'Zen Maru Gothic', system-ui, sans-serif;
+
+  --color-sky-light: var(--sky-light);
+  --color-sky-medium: var(--sky-medium);
+  --color-train-blue: var(--train-blue);
+  --color-train-white: var(--train-white);
+  --color-track-brown: var(--track-brown);
+  --color-grass-green: var(--grass-green);
+  --color-success-gold: var(--success-gold);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+}
+
+/* 雲の浮遊アニメーション */
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  25%       { transform: translateY(-10px) translateX(5px); }
+  50%       { transform: translateY(-5px) translateX(-5px); }
+  75%       { transform: translateY(-15px) translateX(3px); }
+}
+
+/* 紙吹雪の落下アニメーション */
+@keyframes fall {
+  0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+}
+
+/* ----------------------------------------------------------------
+ * Base
+ * ---------------------------------------------------------------- */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100dvh;
+  font-family: 'Zen Maru Gothic', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
