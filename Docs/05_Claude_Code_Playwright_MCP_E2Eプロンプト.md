@@ -23,7 +23,7 @@ status: draft
 ## Claude Code投入用（コピペ用）
 
 ```markdown
-## タスク: mission-liner2 の E2E テストを Playwright MCP で実施する
+## タスク: mission-liner の E2E テストを Playwright MCP で実施する
 
 あなたはQAエンジニア兼フロントエンドエンジニアです。  
 Playwright MCP を使って、アプリの主要フローをE2Eテストしてください。
